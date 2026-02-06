@@ -1,0 +1,511 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #00e5cc;
+    color: #0a0e27;
+}
+
+body.dark {
+    background-color: #0a0e27;
+    color: #ffffff;
+}
+
+/* Header */
+header {
+    background-color: #0a0e27;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+body.dark header {
+    background-color: #1a1e37;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #00e5cc;
+}
+
+.theme-btn {
+    background-color: #ffffff;
+    color: #0a0e27;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.theme-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.3);
+}
+
+/* EU */
+.EU{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 100px;
+}
+
+.EU-text {
+    max-width: 600px;
+}
+
+.EU-text h2 {
+    font-size: 24px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+body.dark .EU-text h2 {
+    color: #aaa;
+}
+
+.EU-text h1 {
+    font-size: 64px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.EU-text h3 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.social {
+    display: flex;
+    gap: 20px;
+}
+
+.social a {
+    width: 50px;
+    height: 50px;
+    background-color: #0a0e27;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 24px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.social a:hover {
+    transform: translateY(-5px);
+    background-color: #00e5cc;
+}
+
+body.dark .social a {
+    background-color: #ffffff;
+    color: #0a0e27;
+}
+
+body.dark .social a:hover {
+    background-color: #00e5cc;
+    color: #0a0e27;
+}
+
+.EU-foto {
+    width: 400px;
+    height: 400px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    overflow: hidden;
+}
+
+.EU-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+body.dark .EU-foto {
+    background-color: #1a1e37;
+    color: #ffffff;
+}
+
+/* Sobre */
+.sobre {
+    background-color: #0a0e27;
+    padding: 100px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+body.dark .sobre {
+    background-color: #1a1e37;
+}
+
+.sobre-foto {
+    width: 600px;
+    height: 500px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    overflow: hidden;
+}
+
+.sobre-texto {
+    color: #ffffff;
+}
+
+.sobre-texto h2 {
+    background-color: #00e5cc;
+    color: #0a0e27;
+    padding: 10px 30px;
+    border-radius: 25px;
+    display: inline-block;
+    margin-bottom: 30px;
+}
+
+.sobre-texto p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Skills */
+.skills {
+    padding: 100px;
+    text-align: center;
+}
+
+.skills h2 {
+    background-color: #0a0e27;
+    color: #ffffff;
+    padding: 15px 50px;
+    border-radius: 35px;
+    display: inline-block;
+    margin-bottom: 50px;
+    font-size: 28px;
+}
+
+body.dark .skills h2 {
+    background-color: #1a1e37;
+}
+
+.skills-box {
+    background-color: #0a0e27;
+    padding: 50px;
+    border-radius: 30px;
+    display: inline-block;
+}
+
+body.dark .skills-box {
+    background-color: #1a1e37;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.skill {
+    background-color: #ffffff;
+    color: #0a0e27;
+    padding: 30px 50px;
+    border-radius: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skill:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Projetos */
+.projetos {
+    padding: 100px;
+}
+
+.projetos h2 {
+    background-color: #0a0e27;
+    color: #ffffff;
+    padding: 15px 50px;
+    border-radius: 35px;
+    display: inline-block;
+    margin-bottom: 50px;
+    font-size: 28px;
+}
+
+body.dark .projetos h2 {
+    background-color: #1a1e37;
+}
+
+.projetos-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.projeto {
+    background-color: #ffffff;
+    border-radius: 20px;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-decoration: none;
+    color: #0a0e27;
+    font-weight: bold;
+}
+
+.projeto svg {
+    transition: transform 0.3s;
+}
+
+.projeto:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.projeto:hover svg {
+    transform: rotate(360deg);
+}
+
+body.dark .projeto {
+    background-color: #1a1e37;
+    color: #ffffff;
+}
+
+/* Contato */
+.contato {
+    padding: 100px;
+}
+
+.contato h2 {
+    background-color: #0a0e27;
+    color: #ffffff;
+    padding: 15px 50px;
+    border-radius: 35px;
+    display: inline-block;
+    margin-bottom: 50px;
+    font-size: 28px;
+}
+
+body.dark .contato h2 {
+    background-color: #1a1e37;
+}
+
+.contato-flex {
+    display: flex;
+    gap: 50px;
+}
+
+.contato-info {
+    background-color: rgba(10, 14, 39, 0.8);
+    padding: 50px;
+    border-radius: 20px;
+    color: #ffffff;
+    flex: 1;
+}
+
+.contato-info h3 {
+    margin-bottom: 30px;
+    font-size: 24px;
+}
+
+.contato-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.formulario {
+    flex: 2;
+    background-color: rgba(10, 14, 39, 0.8);
+    padding: 50px;
+    border-radius: 20px;
+}
+
+.campo {
+    margin-bottom: 25px;
+}
+
+.campo label {
+    display: block;
+    color: #ffffff;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.linha {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.campo input,
+.campo textarea {
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+}
+
+.campo textarea {
+    height: 200px;
+}
+
+.btn-enviar {
+    background-color: #00e5cc;
+    color: #0a0e27;
+    padding: 15px 50px;
+    border-radius: 25px;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn-enviar:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 20px rgba(0, 229, 204, 0.5);
+}
+
+/* Footer */
+footer {
+    background-color: #0a0e27;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px;
+}
+
+body.dark footer {
+    background-color: #1a1e37;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.modal-content {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 500px;
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+body.dark .modal-content {
+    background-color: #1a1e37;
+    color: #ffffff;
+}
+
+.btn-fechar {
+    background-color: #00e5cc;
+    color: #0a0e27;
+    padding: 10px 30px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    header {
+        padding: 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .EU {
+        flex-direction: column;
+        padding: 50px 20px;
+        text-align: center;
+    }
+
+    .EU-text h1 {
+        font-size: 40px;
+    }
+
+    .EU-foto {
+        width: 300px;
+        height: 300px;
+    }
+
+    .sobre {
+        flex-direction: column;
+        padding: 50px 20px;
+    }
+
+    .sobre-foto {
+        width: 100%;
+        height: 400px;
+    }
+
+    .skills,
+    .projetos,
+    .contato {
+        padding: 50px 20px;
+    }
+
+    .skills-grid,
+    .projetos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contato-flex {
+        flex-direction: column;
+    }
+
+    .linha {
+        grid-template-columns: 1fr;
+    }
+}
